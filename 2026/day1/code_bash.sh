@@ -1,5 +1,4 @@
 #!/bin/bash
-
 #part 1
 most_common=$(cat input.txt | sort -n | uniq -c | sort -nr | head -n 3 | awk '{print $2}' | tr '\n' ' ')
 multiply=$(echo "$most_common" | awk '{print $1 * $2 * $3}')
